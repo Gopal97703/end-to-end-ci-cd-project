@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: spring-boot-app
-        image: gopal703/ci-cd-V:40
+        image: gopal703/ci-cd-v:40
         ports:
         - containerPort: 8080
