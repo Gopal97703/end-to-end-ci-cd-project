@@ -55,26 +55,26 @@ The pipeline consists of the following stages:
 
 
 
-![CI/CD Architecture](images/Screenshot 2026-12-20 231039.png)
+![Jenkins Pipeline](images/Screenshot%202026-12-20%20231039.png)
 
 ## Project Screenshots
 
 ### 1. Jenkins Pipeline Execution
 
 
-![Jenkins Pipeline](images/Screenshot 2026-12-20 231039.png)
+![SonarQube Dashboard](images/Screenshot%202026-12-20%20233902.png)
 
 ### 2. SonarQube Code Analysis
 
 
-![SonarQube Dahsboard](images/Screenshot 2026-12-20 233902.png)
+![Argo CD Dashboard](images/Screenshot%202026-12-20%20234215.png)
 
 
 ### 5. Argo CD Dashboard
 
 
 
-![Argo CD](images/Screenshot 2026-12-20 234215.png)
+![Additional Screenshot](images/Screenshot%202026-12-20%20234909.png)
 
 ## Key Highlights
 
