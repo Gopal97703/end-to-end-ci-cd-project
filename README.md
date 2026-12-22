@@ -67,8 +67,7 @@ The pipeline consists of the following stages:
 ### 2. SonarQube Code Analysis
 
 
-
-![SonarQube Dashboard](images/Screenshot 2026-12-20 233902.png)
+![SonarQube Dahsboard](images/Screenshot 2026-12-20 233902.png)
 
 
 ### 5. Argo CD Dashboard
